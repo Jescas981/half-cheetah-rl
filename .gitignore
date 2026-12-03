@@ -1,0 +1,39 @@
+# Entornos, cachés y empaquetado de Python
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+/dist/
+
+# Entrenamientos, checkpoints y logs
+/tensorboard/
+/experiments/checkpoints/
+*.pt
+*.pth
+*.ckpt
+events.out.tfevents.*
+MUJOCO_LOG.TXT
+
+# Compilación del informe
+/build/
+/latex/build/
+/latex/*.aux
+/latex/*.fdb_latexmk
+/latex/*.fls
+/latex/*.log
+/latex/*.out
+/latex/*.synctex.gz
+/latex/main.pdf
+
+# Configuración local y archivos temporales
+/.aws/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+~$*.pptx
+*.pptx
+/latex
