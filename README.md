@@ -71,19 +71,6 @@ Resultados a **2 960 000 transiciones**, expresados como media ± margen del int
 
 Dueling DQN con la observación de referencia obtuvo el mayor retorno medio al presupuesto final y mostró mayor variación entre semillas que PPO con esa misma observación. Los intervalos de las diferencias pareadas de la ablación incluyen cero.
 
-## Reproducir las figuras y el informe
-
-Con las 12 corridas completas, ejecuta:
-
-```bash
-python -m pip install matplotlib
-python latex/results.py
-cd latex
-latexmk -pdf -outdir=build main.tex
-```
-
-El script reconstruye las figuras y tablas en `latex/figures/`. Para compilar se necesita LaTeX con `latexmk` y la clase Springer LNCS (`llncs.cls`). El PDF se genera en `latex/build/main.pdf`.
-
 ## Estructura
 
 | Ruta | Contenido |
